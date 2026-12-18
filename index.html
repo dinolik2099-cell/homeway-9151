@@ -13,18 +13,18 @@ h1,h2,p{margin:0}
 h1{font-size:27px;letter-spacing:2px}
 header p{font-size:14px;margin:6px 0 22px}
 a{color:inherit;overflow-wrap:anywhere;text-decoration:none}
-nav,main{max-width:630px;margin:auto}
-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-nav a{display:grid;align-content:center;padding:13px 4px;border-radius:10px;background:#fff5f3;color:#9e1530;box-shadow:0 3px 8px #97002530}
-nav a:first-child{grid-column:1/-1;background:white;grid-template-columns:auto auto;gap:2px 10px;justify-content:center;align-items:center}
-nav strong{font-size:17px}
-nav span{color:#5f4b51;font-size:14px}
-nav em{font:inherit;font-size:12px;color:#945009;margin-top:4px}
-nav a:first-child strong{font-size:20px}
-nav a:first-child span{grid-column:1/-1;grid-row:2;font-size:16px}
-nav a:first-child em{grid-column:2;grid-row:1;background:#ddffed;color:#116443;border-radius:14px;padding:2px 9px;margin:0;font-weight:600}
-nav a:hover,nav a:focus-visible{background:white;box-shadow:0 0 0 3px #ffc4b5}
-a:focus-visible,summary:focus-visible{outline:3px solid #243b85;outline-offset:2px}
+.priority,main{max-width:630px;margin:auto}
+.priority{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.priority a{display:grid;align-content:center;padding:13px 4px;border-radius:10px;background:#fff5f3;color:#9e1530;box-shadow:0 3px 8px #97002530}
+.priority a:first-child{grid-column:1/-1;background:white;grid-template-columns:auto auto;gap:2px 10px;justify-content:center;align-items:center}
+.priority strong{font-size:17px}
+.priority span{color:#5f4b51;font-size:14px}
+.priority em{font:inherit;font-size:12px;color:#945009;margin-top:4px}
+.priority a:first-child strong{font-size:20px}
+.priority a:first-child span{grid-column:1/-1;grid-row:2;font-size:16px}
+.priority a:first-child em{grid-column:2;grid-row:1;background:#ddffed;color:#116443;border-radius:14px;padding:2px 9px;margin:0;font-weight:600}
+.priority a:hover,.priority a:focus-visible{background:white;box-shadow:0 0 0 3px #ffc4b5}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #243b85;outline-offset:2px}
 small{display:block;margin-top:18px;font-size:13px}
 main{width:calc(100% - 36px);padding:24px 0 36px}
 h2{font-size:19px;border-left:4px solid #d62440;line-height:1.2;padding-left:10px;margin-bottom:10px}
@@ -48,21 +48,40 @@ section{display:grid;grid-template-columns:25px 1fr;gap:10px;margin-top:25px}
 b{font:400 23px/1.2 Arial;color:#d31a36}
 h3{margin:0;align-self:center;font-size:17px}
 section p{font-size:14px;color:#615c62;margin-bottom:5px}
-@media(max-width:420px){header{padding:24px 14px 18px}h1{font-size:23px}nav{gap:9px}nav strong{font-size:15px}nav a:first-child span{font-size:14px}small{font-size:12px}main{width:calc(100% - 30px)}summary,.links a{font-size:14px}main span{font-size:12px}}
+#save>div{display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:wrap}
+#save h2{margin:0}
+#save button{background:#ba1535;color:white;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;border:0;border-radius:9px;padding:0 13px;min-height:44px}
+#save button:hover{background:#99102d}
+#save p{margin:6px 0 10px;color:#66565e;font-size:14px}
+#save a{display:flex;align-items:center;gap:6px 14px;padding:12px 14px;color:#9e1530;background:#fff3f2;border:1px solid #f4c9cd;border-radius:10px;font-size:15px}
+#save a+a{margin-top:8px;color:#54404a;background:#faf8f8;border-color:#e8e0e2}
+#save a:after{content:"↗";margin-left:auto;font-size:17px}
+#save span{color:#56454d;font:14px/1.5 Arial,sans-serif}
+#save textarea{width:100%;margin-top:8px;font:14px/1.5 Arial,sans-serif}
+@media(max-width:580px){#save a{display:grid;grid-template-columns:1fr auto;gap:2px;padding:9px 11px}#save span{grid-area:2/1/3/3;font-size:13px}#save a:after{grid-area:1/2}}
+@media(max-width:360px){#save span{font-size:12px}#save p{font-size:13px}}
+@media(max-width:420px){header{padding:24px 14px 18px}h1{font-size:23px}.priority{gap:9px}.priority strong{font-size:15px}.priority a:first-child span{font-size:14px}small{font-size:12px}main{width:calc(100% - 30px)}summary,.links a{font-size:14px}main span{font-size:12px}}
 </style>
 </head>
 <body>
 <header>
 <h1>回家的路 · 最新导航</h1>
 <p>按电信、联通、移动实测排序，打不开时请换个地址。</p>
-<nav aria-label="优先入口">
+<div class="priority" role="navigation" aria-label="优先入口">
 <a href="https://saltlakecitydroneservices.com/" target="_blank" rel="noopener noreferrer"><strong>51 吃瓜</strong><span>saltlakecitydroneservices.com</span><em>优先访问</em></a>
 <a href="https://51chigua.live/" target="_blank" rel="noopener noreferrer"><strong>51 吃瓜 · 备用</strong><span>51chigua.live</span><em>部分移动线路不稳定</em></a>
 <a href="https://newavs.com/" target="_blank" rel="noopener noreferrer"><strong>NewAVS</strong><span>newavs.com</span><em>部分移动线路不稳定</em></a>
-</nav>
+</div>
 <small>三网抽测于 <time datetime="2026-12-18">2026 年 12 月 18 日</time> · 仅限 18 岁以上访问</small>
 </header>
 <main>
+<aside id="save" aria-labelledby="save-title">
+<div><h2 id="save-title">收藏导航地址</h2><button hidden type="button" id="copy" aria-live="polite">复制两个网址</button></div>
+<p>请分别打开并收藏，主入口打不开时用备用入口。</p>
+<a href="https://dinolik2099-cell.github.io/homeway-9151/" target="_blank" rel="noopener noreferrer"><strong>主入口 · GitHub</strong><span>https://dinolik2099-cell.github.io/homeway-9151/</span></a>
+<a href="https://homeway-9151.pages.dev/" target="_blank" rel="noopener noreferrer"><strong>备用入口 · Cloudflare</strong><span>https://homeway-9151.pages.dev/</span></a>
+<textarea hidden readonly rows="4" aria-label="请手动复制两个导航网址"></textarea>
+</aside>
 <h2>51 吃瓜 · 备用地址</h2>
 <div class="links">
 <a href="https://3o1c5d.lol/" target="_blank" rel="noopener noreferrer">3o1c5d.lol<span>三网抽测通过</span></a>
@@ -101,6 +120,24 @@ section p{font-size:14px;color:#615c62;margin-bottom:5px}
 </section>
 </main>
 <script>
+const save = document.getElementById("save");
+const copy = document.getElementById("copy");
+const field = save.querySelector("textarea");
+const urls = Array.from(save.querySelectorAll("a"), a => a.href).join("\n");
+copy.hidden = false;
+copy.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(urls);
+    field.hidden = true;
+    copy.textContent = "已复制两个网址";
+  } catch {
+    field.value = urls;
+    field.hidden = false;
+    field.focus();
+    field.select();
+    copy.textContent = "请手动复制";
+  }
+});
 // 邮箱端开启并验证自动回复后，在引号内填入收信地址。
 const mailbox = "";
 if (mailbox) {
