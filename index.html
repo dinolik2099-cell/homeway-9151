@@ -76,11 +76,12 @@ section p{font-size:14px;color:#615c62;margin-bottom:5px}
 </header>
 <main>
 <aside id="save" aria-labelledby="save-title">
-<div><h2 id="save-title">收藏导航地址</h2><button hidden type="button" id="copy" aria-live="polite">复制两个网址</button></div>
-<p>请分别打开并收藏，主入口打不开时用备用入口。</p>
+<div><h2 id="save-title">收藏导航地址</h2><button hidden type="button" id="copy" aria-live="polite">复制三个网址</button></div>
+<p>请收藏这三个地址，主入口打不开时依次试用备用入口。</p>
 <a href="https://dinolik2099-cell.github.io/homeway-9151/" target="_blank" rel="noopener noreferrer"><strong>主入口 · GitHub</strong><span>https://dinolik2099-cell.github.io/homeway-9151/</span></a>
-<a href="https://homeway-9151.pages.dev/" target="_blank" rel="noopener noreferrer"><strong>备用入口 · Cloudflare</strong><span>https://homeway-9151.pages.dev/</span></a>
-<textarea hidden readonly rows="4" aria-label="请手动复制两个导航网址"></textarea>
+<a href="https://homeway-9151.pages.dev/" target="_blank" rel="noopener noreferrer"><strong>备用 1 · Cloudflare</strong><span>https://homeway-9151.pages.dev/</span></a>
+<a href="https://luodi-f3c67.firebaseapp.com/" target="_blank" rel="noopener noreferrer"><strong>备用 2 · Firebase</strong><span>https://luodi-f3c67.firebaseapp.com/</span></a>
+<textarea hidden readonly rows="6" aria-label="请手动复制三个导航网址"></textarea>
 </aside>
 <h2>51 吃瓜 · 备用地址</h2>
 <div class="links">
@@ -129,7 +130,7 @@ copy.addEventListener("click", async () => {
   try {
     await navigator.clipboard.writeText(urls);
     field.hidden = true;
-    copy.textContent = "已复制两个网址";
+    copy.textContent = "已复制三个网址";
   } catch {
     field.value = urls;
     field.hidden = false;
